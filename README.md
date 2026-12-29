@@ -1,4 +1,4 @@
-# Hi, I'm Srushti 👋
+# Hi, I'm Srushti Shetti 👋
 
 QA Automation Engineer and Business Analytics graduate based in Cork, Ireland.
 
