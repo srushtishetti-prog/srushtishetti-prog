@@ -8,9 +8,9 @@ QA Automation Engineer and Business Analytics graduate based in Cork, Ireland.
 - 🌱 Currently building: a Playwright test automation framework with CI/CD
 
 ## 🛠️ Tools I work with
-**Testing:** Playwright · Selenium · Postman · Regression & API testing
-**Programming & Data:** Python · SQL · Power BI · Streamlit
-**Delivery:** Git · CI/CD · Azure DevOps · Agile/Scrum
+- **Testing:** Playwright · Selenium · Postman · Regression & API testing
+- **Programming & Data:** Python · SQL · Power BI · Streamlit
+- **Delivery:** Git · CI/CD · Azure DevOps · Agile/Scrum
 
 ## 📌 Featured projects
 - **[HPC-Optimizer](https://github.com/srushtishetti-prog/HPC-Optimizer)**: carbon-aware scheduling for data centres (MSc thesis)
